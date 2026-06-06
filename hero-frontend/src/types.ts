@@ -8,7 +8,7 @@ export interface CreateEventRequest {
 }
 
 export interface CreateEventResponse {
-  id: number
+  eventId: number
 }
 
 export interface EventSummaryResponse {

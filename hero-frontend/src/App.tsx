@@ -298,7 +298,7 @@ function App() {
 
         {createResult && (
           <div className="message success">
-            Event created with id <strong>{createResult.id}</strong>.
+            Event created with id <strong>{createResult.eventId}</strong>.
           </div>
         )}
         {createError && <div className="message error">{createError}</div>}
@@ -356,7 +356,7 @@ function App() {
             <textarea
               value={inviteeEmails}
               onChange={(e) => setInviteeEmails(e.target.value)}
-              placeholder="one email per line or comma separated"
+              placeholder="comma separated emails"
               rows={4}
               required
             />
